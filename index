@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang = "ru">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv = "X-UA-Compatible" content="IE=edge">
+	<meta name = "viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="dogstyle.css">
+	<title>Собачкин хвост</title>
+</head>
+<body>
+
+<header class = "headd container2">
+	<div class = "container1">
+		<span><h1>Собачкин хвост</h1></span>
+		<img src = "logo.png" alt = "Логотип" class = "img1">
+		
+	</div>
+	<div class = "buttons1">
+		<div class= "spisok">
+		<button>Каталог</button>
+		<div class = "content">
+		<a href = "dogsfood.html">Корм для Собак</a>
+		<a href = "catsfood.html">Корм для кошек</a>
+		<a href = "Dogstail_tovari.html">Игрушки для собак</a>
+		<a href = "accecat.html">Игрушки для кошек</a>
+		<a href = "accessories.html">Аксессуары для собак</a>
+		<a href = "blina.html">Аксессуары для кошек</a>
+		</div>
+		</div>
+		<a href = "otveti.html"><button>Советы от ветеринара</button></a>
+	</div>
+</header>
+
+<main class = "main1">
+	<h2>Добро пожаловать в «Собачкин хвост» — 
+	пространство бережной заботы о питомцах ❤️</h2>
+	<img src = "вместе.png" alt = "Котенок и щенок">
+	<section>
+		<h3>Для кошек</h3>
+		<a href = "accecat.html"><div>Игрушки</div></a>
+		<a href = "catsfood.html"><div>Корм</div></a>
+		<a href = "blina.html"><div>Аксессуары</div></a>
+	</section>
+	
+	<section>
+		<h3>Для собак</h3>
+		<a href = "Dogstail_tovari.html"><div>Игрушки</div></a>
+		<a href = "dogsfood.html"><div>Корм</div></a>
+		<a href = "accessories.html"><div>Аксессуары</div></a>
+	</section>
+</main>
+
+
+
+
+<footer class = "foot">
+		<span>2026@ - “Собачкин хвост”. Все права защищены</span>
+		<a href = "https://vk.com/soba4kinXv0st">
+		<img src = "вк2.png" alt = "вконтакте" class = "img2">
+		</a>
+</footer>
+<script src = "javadog.js"></script>
+</body>
+</html>
